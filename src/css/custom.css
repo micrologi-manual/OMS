@@ -1,0 +1,182 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+:root {
+  /* 👇 ヘッダーの背景色を「白」に強制上書きします */
+  --ifm-navbar-background-color: #ffD900; 
+}
+/* 💡 ダークモードのときでも、ヘッダー（navbar）の中身を黒色に固定する設定 */
+[data-theme='dark'] .navbar {
+  /* メニューリンクの文字色を「黒」に固定 */
+  --ifm-navbar-link-color: #000000;
+  /* マウスを乗せた（ホバー）ときは、少しだけ薄い黒にする */
+  --ifm-navbar-link-hover-color: #444444;
+  --ifm-navbar-link-active-color: #000000;
+}
+
+/* サイトのタイトル名や、スマホ用のハンバーガーボタンも強制的に「黒」にします */
+[data-theme='dark'] .navbar__title,
+[data-theme='dark'] .navbar__toggle {
+  color: #000000 !important;
+}
+
+/* 💡 （おまけ）もしダークモード時の「ライト/ダーク切り替えボタン（月や太陽のアイコン）」も見づらければ、これも黒にできます */
+[data-theme='dark'] .navbar .clean-btn {
+  color: #000000 !important;
+}
+
+
+.box{
+    background-color:#fcfcfc;
+    border:1px solid #dfdfdf;
+    padding:16px 20px;
+    border-radius:4px;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+[data-theme='dark'] .box{
+  background-color:#242526;
+  border: 1px solid #3a3b3c;
+  color:#e3e3e3;
+}
+
+.green{color:green;}
+
+[data-theme='dark'] .green{
+  color:#22c55e;
+}
+
+.red{color:red;}
+
+.blue{
+  color:#1a66cc;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .blue{
+  color: #66b2ff;
+}
+
+.orange{color:orange;}
+
+
+.ybox{
+  background-color: #fff9e6; 
+  border: 1px solid #fbe5a1; 
+  color: #856404;
+  padding: 16px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+html[data-theme='dark'] .ybox {
+  background-color: #382d12; 
+  border: 1px solid #6b561c; 
+  color: #ffecb3;            
+}
+
+.gbox{
+  background-color: #edf7ed; 
+  border: 1px solid #c5e1a5;
+  color: #155724; 
+  padding: 16px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+
+html[data-theme='dark'] .gbox {
+  background-color: #1a331e; 
+  border: 1px solid #2e5c35; 
+  color: #c8e6c9;            
+}
+
+.wbox {
+  background-color: #ffffff;
+  border: 1px solid #333333; 
+  color: #ea7000;           
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-weight: bold;       
+}
+
+html[data-theme='dark'] .wbox{
+  background-color: transparent; 
+  border: 1px solid #7a7a7a;    
+  color: #ffb84d;
+}
+
+.rbox {
+  background-color: #fdeded;
+  border: 1px solid #f5c2c7;
+  color: #842029;
+  padding: 16px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+html[data-theme='dark'] .rbox {
+  background-color: #331a1d;
+  border: 1px solid #662930;
+  color: #f8d7da;
+}
+.navy{color:navy}
+
+.lblue{color:#5BACB8;}
+
+html {
+  scroll-behavior: smooth;
+}
+
+*[id] {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 20px); 
+}
+
+.bbox {
+  background-color: #edf5fd;
+  border: 1px solid #b6d4fe;
+  color: #084298;
+  padding: 16px 20px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+html[data-theme='dark'] .bbox {
+  background-color: #17273b;
+  border: 1px solid #264b73;
+  color: #cfe2ff;
+}
